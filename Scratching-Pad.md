@@ -6,12 +6,18 @@
 
 # Milk-V Jupiter
 
-## U-Boot with 512 chars boot parameters & substituting strings
+## U-Boot with 512 Chars Boot Parameters & Substituting Strings
 * Clone https://gitee.com/bianbu-linux/uboot-2022.10.git
-* Use this config https://raw.githubusercontent.com/cwt/wiki/main/Jupiter/u-boot-512-chars-substrings-config
-* recheck with `make menuconfig`
+* Use this config: https://raw.githubusercontent.com/cwt/wiki/main/Jupiter/u-boot-512-chars-substrings-config
+* Recheck with `make menuconfig`
 
 ## U-Boot Env with Extlinux Boot Menu (NVMe SSD)
-**Note: You need the new u-boot above**
+**Note: You need the new U-Boot version mentioned above**
 * Place this [env file](https://raw.githubusercontent.com/cwt/wiki/main/Jupiter/env_k1-x.txt) as `/boot/env_k1-x.txt`
 * Place this [extlinux.conf](https://raw.githubusercontent.com/cwt/wiki/main/Jupiter/extlinux.conf) as `/boot/extlinux/extlinux.conf`
+
+## Firmware
+**Note: You need to copy _at least_ these files to other distros to boot on Jupiter**
+* `/usr/lib/firmware/esos.elf`
+* `/usr/lib/firmware/rgx.fw.36.29.52.182`
+* `/usr/lib/firmware/rgx.sh.36.29.52.182`
