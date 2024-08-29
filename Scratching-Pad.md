@@ -24,3 +24,7 @@
 /usr/lib/firmware/rgx.fw.36.29.52.182
 /usr/lib/firmware/rgx.sh.36.29.52.182
 ```
+And these files for video codecs
+```
+/usr/lib/firmware/linlon-v52_v76-80-2/*
+```
