@@ -14,7 +14,7 @@
 ## U-Boot Env with Extlinux Boot Menu (NVMe SSD)
 **Note: You need the new U-Boot version mentioned above**
 * Place this [env file](https://raw.githubusercontent.com/cwt/wiki/main/Jupiter/env_k1-x.txt) as `/boot/env_k1-x.txt`
-** Generate new MAC addresses via https://dnschecker.org/mac-address-generator.php
+  * Generate new MAC addresses via https://dnschecker.org/mac-address-generator.php
 * Place this [extlinux.conf](https://raw.githubusercontent.com/cwt/wiki/main/Jupiter/extlinux.conf) as `/boot/extlinux/extlinux.conf`
 
 ## Firmware
