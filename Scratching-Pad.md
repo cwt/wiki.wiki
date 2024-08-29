@@ -17,7 +17,7 @@
 * Place this [extlinux.conf](https://raw.githubusercontent.com/cwt/wiki/main/Jupiter/extlinux.conf) as `/boot/extlinux/extlinux.conf`
 
 ## Firmware
-**Note: You need to copy _at least_ these files to other distros to boot on Jupiter**
+**Note: You need to copy _at least_ these files from Bianbu Linux to other distros to boot on Jupiter**
 * `/usr/lib/firmware/esos.elf`
 * `/usr/lib/firmware/rgx.fw.36.29.52.182`
 * `/usr/lib/firmware/rgx.sh.36.29.52.182`
