@@ -5,6 +5,6 @@
 ```
 
 # Milk-V Jupiter
-## U-Boot with 512 chars boot parameters
+## U-Boot with 512 chars boot parameters & substituting strings
 * Clone https://gitee.com/bianbu-linux/uboot-2022.10.git
 * Use this config
