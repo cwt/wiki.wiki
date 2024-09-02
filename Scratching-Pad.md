@@ -28,3 +28,9 @@ And these files for video codecs
 ```
 /usr/lib/firmware/linlon-v52_v76-80-2/*
 ```
+
+## WiFi
+* Create a new file as `/etc/modules-load.d/jupiter-wifi.conf` with the following line:
+  ```
+  8852bs
+  ```
