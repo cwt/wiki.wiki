@@ -34,7 +34,7 @@ And these files for video codecs
   ```
   8852bs
   ```
-* If you want to disable all `RTW: ...` log that appeared in `dmesg` (https://community.milkv.io/t/how-to-mute-this-wifi-log-in-dmesg/2729), create a new file as `/etc/modprobe.d/rtl_8852bs.conf` with the following lines:
+* If you want to [disable all `RTW: ...` log that appeared in `dmesg`](https://community.milkv.io/t/how-to-mute-this-wifi-log-in-dmesg/2729?u=cwt), create a new file as `/etc/modprobe.d/rtl_8852bs.conf` with the following lines:
   ```
   options 8852bs rtw_drv_log_level=0
   options 8852bs rtw_phl_log_level=0
