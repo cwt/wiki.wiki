@@ -39,3 +39,8 @@ And these files for video codecs
   options 8852bs rtw_drv_log_level=0
   options 8852bs rtw_phl_log_level=0
   ```
+## ArchLinux
+* Disable pacman's sandbox
+  ```
+  $ sudo sed -i -e "s/^#DisableSandbox/DisableSandbox/" /etc/pacman.conf
+  ```
